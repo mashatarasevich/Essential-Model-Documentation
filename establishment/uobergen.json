@@ -33,7 +33,8 @@
         "institution",
         "wcrp:establishment",
         "emd",
-        "esgvoc:Establishment"
+        "esgvoc:Establishment",
+        "undefined"
     ],
     "@id": "uobergen"
 }

@@ -11,7 +11,8 @@
     "@type": [
         "wcrp:horizontal_subgrid",
         "emd",
-        "esgvoc:HorizontalSubgrid"
+        "esgvoc:HorizontalSubgrid",
+        "undefined"
     ],
     "@id": "g288_x-velocity_y-velocity"
 }

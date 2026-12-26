@@ -1,7 +1,7 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/cell_variable_type/",
-        "@base": "https://emd.wcrp-cmip.org/cell_variable_type/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/CellVariableType/"
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/cell_variable_type/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/cell_variable_type/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/CellVariableType/"
     }
 }

@@ -9,7 +9,8 @@
     "@type": [
         "wcrp:calendar",
         "emd",
-        "esgvoc:Calendar"
+        "esgvoc:Calendar",
+        "undefined"
     ],
     "@id": "365-day"
 }

@@ -1,7 +1,7 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/truncation_method/",
-        "@base": "https://emd.wcrp-cmip.org/truncation_method/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/TruncationMethod/"
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/truncation_method/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/truncation_method/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/TruncationMethod/"
     }
 }

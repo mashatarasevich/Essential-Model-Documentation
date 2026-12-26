@@ -1,8 +1,8 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/horizontal_computational_grid/",
-        "@base": "https://emd.wcrp-cmip.org/horizontal_computational_grid/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/HorizontalComputationalGrid/",
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/horizontal_computational_grid/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/horizontal_computational_grid/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/HorizontalComputationalGrid/",
         "arrangement": {
             "@context": "../arrangement/_context",
             "@type": "@id"

@@ -1,8 +1,8 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/model/",
-        "@base": "https://emd.wcrp-cmip.org/model/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/Model/",
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/model/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/model/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/Model/",
         "calendar": {
             "@context": "../calendar/_context",
             "@type": "@id"

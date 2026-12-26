@@ -1,8 +1,8 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/horizontal_grid_cell/",
-        "@base": "https://emd.wcrp-cmip.org/horizontal_grid_cell/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/HorizontalGridCell/",
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/horizontal_grid_cell/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/horizontal_grid_cell/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/HorizontalGridCell/",
         "grid_mapping": {
             "@context": "../grid_mapping/_context",
             "@type": "@id"

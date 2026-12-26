@@ -18,7 +18,8 @@
         "organisation",
         "wcrp:establishment",
         "emd",
-        "esgvoc:Establishment"
+        "esgvoc:Establishment",
+        "undefined"
     ],
     "@id": "e3sm-project"
 }

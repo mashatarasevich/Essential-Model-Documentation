@@ -9,7 +9,8 @@
     "@type": [
         "wcrp:truncation_method",
         "emd",
-        "esgvoc:TruncationMethod"
+        "esgvoc:TruncationMethod",
+        "undefined"
     ],
     "@id": "triangular"
 }

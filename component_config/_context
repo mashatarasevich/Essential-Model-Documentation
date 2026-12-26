@@ -1,8 +1,8 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/component_config/",
-        "@base": "https://emd.wcrp-cmip.org/component_config/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/ComponentConfig/",
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/component_config/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/component_config/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/ComponentConfig/",
         "horizontal_computational_grid": {
             "@context": "../horizontal_computational_grid/_context",
             "@type": "@id"

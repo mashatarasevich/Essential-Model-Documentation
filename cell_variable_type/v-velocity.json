@@ -6,7 +6,8 @@
     "@type": [
         "wcrp:cell_variable_type",
         "emd",
-        "esgvoc:CellVariableType"
+        "esgvoc:CellVariableType",
+        "undefined"
     ],
     "@id": "v-velocity"
 }

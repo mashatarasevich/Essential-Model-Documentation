@@ -6,7 +6,8 @@
     "@type": [
         "wcrp:grid_mapping",
         "emd",
-        "esgvoc:GridMapping"
+        "esgvoc:GridMapping",
+        "undefined"
     ],
     "@id": "lambert-azimuthal-equal-area"
 }

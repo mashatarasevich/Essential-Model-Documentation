@@ -6,7 +6,8 @@
     "@type": [
         "wcrp:region",
         "emd",
-        "esgvoc:Region"
+        "esgvoc:Region",
+        "undefined"
     ],
     "@id": "limited-area"
 }

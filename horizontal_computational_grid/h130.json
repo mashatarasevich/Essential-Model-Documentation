@@ -11,7 +11,8 @@
     "@type": [
         "wcrp:horizontal_computational_grid",
         "emd",
-        "esgvoc:HorizontalComputationalGrid"
+        "esgvoc:HorizontalComputationalGrid",
+        "undefined"
     ],
     "@id": "h130"
 }

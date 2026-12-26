@@ -1,16 +1,17 @@
 {
-  "validation_key": "h181",
-  "ui_label": "",
-  "description": "",
-  "arrangement": "arakawa-a",
-  "horizontal_subgrids": [
-    "g293_mass_x-velocity_y-velocity"
-  ],
-  "@context": "_context",
-  "@type": [
-    "emd",
-    "wcrp:horizontal_computational_grid",
-    "esgvoc:HorizontalComputationalGrid"
-  ],
-  "@id": "h181"
+    "validation_key": "h181",
+    "ui_label": "",
+    "description": "",
+    "arrangement": "arakawa-a",
+    "horizontal_subgrids": [
+        "g293_mass_x-velocity_y-velocity"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:horizontal_computational_grid",
+        "esgvoc:HorizontalComputationalGrid",
+        "undefined"
+    ],
+    "@id": "h181"
 }

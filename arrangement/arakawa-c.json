@@ -6,7 +6,8 @@
     "@type": [
         "wcrp:arrangement",
         "emd",
-        "esgvoc:Arrangement"
+        "esgvoc:Arrangement",
+        "undefined"
     ],
     "@id": "arakawa-c"
 }

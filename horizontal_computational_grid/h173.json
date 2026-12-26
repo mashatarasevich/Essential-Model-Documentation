@@ -10,7 +10,8 @@
     "@type": [
         "emd",
         "wcrp:horizontal_computational_grid",
-        "esgvoc:HorizontalComputationalGrid"
+        "esgvoc:HorizontalComputationalGrid",
+        "undefined"
     ],
     "@id": "h173"
 }

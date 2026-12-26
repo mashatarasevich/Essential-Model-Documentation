@@ -12,7 +12,8 @@
         "organisation",
         "wcrp:establishment",
         "emd",
-        "esgvoc:Establishment"
+        "esgvoc:Establishment",
+        "undefined"
     ],
     "@id": "ipsl-wegc"
 }

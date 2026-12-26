@@ -6,7 +6,8 @@
     "@type": [
         "wcrp:temporal_refinement",
         "emd",
-        "esgvoc:TemporalRefinement"
+        "esgvoc:TemporalRefinement",
+        "undefined"
     ],
     "@id": "adaptive"
 }

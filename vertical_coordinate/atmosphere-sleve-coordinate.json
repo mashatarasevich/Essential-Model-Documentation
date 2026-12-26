@@ -6,7 +6,8 @@
     "@type": [
         "wcrp:vertical_coordinate",
         "emd",
-        "esgvoc:VerticalCoordinate"
+        "esgvoc:VerticalCoordinate",
+        "undefined"
     ],
     "@id": "atmosphere-sleve-coordinate"
 }

@@ -1,7 +1,7 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/temporal_refinement/",
-        "@base": "https://emd.wcrp-cmip.org/temporal_refinement/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/TemporalRefinement/"
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/temporal_refinement/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/temporal_refinement/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/TemporalRefinement/"
     }
 }

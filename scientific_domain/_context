@@ -1,7 +1,7 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/scientific_domain/",
-        "@base": "https://emd.wcrp-cmip.org/scientific_domain/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/ScientificDomain/"
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/scientific_domain/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/scientific_domain/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/ScientificDomain/"
     }
 }

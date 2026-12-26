@@ -1,8 +1,8 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/establishment/",
-        "@base": "https://emd.wcrp-cmip.org/establishment/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/Establishment/",
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/establishment/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/establishment/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/Establishment/",
         "members": {
             "@context": "_context",
             "@type": "@id"

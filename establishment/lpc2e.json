@@ -29,7 +29,8 @@
         "institution",
         "wcrp:establishment",
         "emd",
-        "esgvoc:Establishment"
+        "esgvoc:Establishment",
+        "undefined"
     ],
     "@id": "lpc2e"
 }

@@ -6,7 +6,8 @@
     "@type": [
         "wcrp:grid_type",
         "emd",
-        "esgvoc:GridType"
+        "esgvoc:GridType",
+        "undefined"
     ],
     "@id": "discrete-points"
 }

@@ -10,7 +10,8 @@
     "@type": [
         "wcrp:units",
         "emd",
-        "esgvoc:Units"
+        "esgvoc:Units",
+        "undefined"
     ],
     "@id": "degree"
 }

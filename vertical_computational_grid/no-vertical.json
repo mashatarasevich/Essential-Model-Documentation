@@ -12,7 +12,8 @@
     "@type": [
         "wcrp:vertical_computational_grid",
         "emd",
-        "esgvoc:VerticalComputationalGrid"
+        "esgvoc:VerticalComputationalGrid",
+        "undefined"
     ],
     "@id": "no-vertical"
 }

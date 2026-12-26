@@ -10,7 +10,8 @@
     "@type": [
         "wcrp:scientific_domain",
         "emd",
-        "esgvoc:ScientificDomain"
+        "esgvoc:ScientificDomain",
+        "undefined"
     ],
     "@id": "atmospheric-chemistry"
 }

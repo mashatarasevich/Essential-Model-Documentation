@@ -1,8 +1,8 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/model_family/",
-        "@base": "https://emd.wcrp-cmip.org/model_family/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/ModelFamily/",
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/model_family/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/model_family/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/ModelFamily/",
         "collaborative_institutions": {
             "@context": "../establishment/_context",
             "@type": "@id"

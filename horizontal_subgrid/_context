@@ -1,8 +1,8 @@
 {
     "@context": {
-        "@alt_base": "https://wcrp-cmip.github.io/Essential-Model-Documentation/horizontal_subgrid/",
-        "@base": "https://emd.wcrp-cmip.org/horizontal_subgrid/",
-        "@vocab": "https://emd.wcrp-cmip.org/docs/contents/HorizontalSubgrid/",
+        "@alt_base": "https://mashatarasevich.github.io/Essential-Model-Documentation/horizontal_subgrid/",
+        "@base": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/horizontal_subgrid/",
+        "@vocab": "https://https://github.com/mashatarasevich/Essential-Model-Documentation/.wcrp-cmip.org/docs/contents/HorizontalSubgrid/",
         "cell_variable_type": {
             "@context": "../cell_variable_type/_context",
             "@type": "@id"

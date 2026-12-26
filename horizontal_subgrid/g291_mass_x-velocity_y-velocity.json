@@ -12,7 +12,8 @@
     "@type": [
         "wcrp:horizontal_subgrid",
         "emd",
-        "esgvoc:HorizontalSubgrid"
+        "esgvoc:HorizontalSubgrid",
+        "undefined"
     ],
     "@id": "g291_mass_x-velocity_y-velocity"
 }
